@@ -8,4 +8,9 @@ extends CharacterBody3D
 @export var bob_speed: float = 10.0
 @export var bob_amount: float = 0.045
 
-var gravity: float =
+var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity")
+var _bob_time: float = 0.0
+var _base_cam_y: float = 0.0
+var inventory: Array[String] = []
+
+@onready var camera_pivot: Node3D

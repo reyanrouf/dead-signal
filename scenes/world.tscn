@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://dvfjkwddvsq7s"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fj7yv"]
+albedo_color = Color(0.16862746, 0.16862746, 0.16862746, 1)
+roughness = 0.85
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_pkg7o"]
+sky_top_color = Color(0, 0, 0, 1)
+sky_horizon_color = Color(0, 0, 0, 1)
+ground_bottom_color = Color(0, 0, 0, 1)
+ground_horizon_color = Color(0, 0, 0, 1)
+
+[sub_resource type="Sky" id="Sky_036b0"]
+sky_material = SubResource("ProceduralSkyMaterial_pkg7o")
+
+[sub_resource type="Environment" id="Environment_tlwt5"]
+background_mode = 2
+sky = SubResource("Sky_036b0")
+tonemap_mode = 4
+ssao_enabled = true
+glow_enabled = true
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.025
+
+[node name="world" type="Node3D" unique_id=621214252]
+
+[node name="Ground" type="CSGBox3D" parent="." unique_id=592483015]
+use_collision = true
+size = Vector3(30, 0.5, 30)
+material = SubResource("StandardMaterial3D_fj7yv")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1340895951]
+environment = SubResource("Environment_tlwt5")
+
+[node name="Moonlight" type="DirectionalLight3D" parent="." unique_id=30576767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45, 30, 0)
+light_color = Color(0.654902, 0.78039217, 0.90588236, 1)
+light_energy = 0.15
+shadow_enabled = true

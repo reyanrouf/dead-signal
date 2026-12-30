@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://dvfjkwddvsq7s"]
 
+[ext_resource type="PackedScene" uid="uid://biacqsmglxwx4" path="res://scenes/player.tscn" id="1_nnsk1"]
+[ext_resource type="PackedScene" uid="uid://cihdcrjk4isn0" path="res://assets/old_creepy_doll_house.glb" id="2_rwgxs"]
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fj7yv"]
 albedo_color = Color(0.16862746, 0.16862746, 0.16862746, 1)
 roughness = 0.85
@@ -24,9 +27,12 @@ volumetric_fog_density = 0.025
 
 [node name="world" type="Node3D" unique_id=621214252]
 
+[node name="Player" parent="." unique_id=1633443558 instance=ExtResource("1_nnsk1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+
 [node name="Ground" type="CSGBox3D" parent="." unique_id=592483015]
 use_collision = true
-size = Vector3(30, 0.5, 30)
+size = Vector3(100, 0.5, 100)
 material = SubResource("StandardMaterial3D_fj7yv")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1340895951]
@@ -37,3 +43,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45, 30, 0)
 light_color = Color(0.654902, 0.78039217, 0.90588236, 1)
 light_energy = 0.15
 shadow_enabled = true
+
+[node name="Sketchfab_Scene" parent="." unique_id=1912314102 instance=ExtResource("2_rwgxs")]
+transform = Transform3D(0.34739703, 0, 0, 0, 0.26040456, 0, 0, 0, 0.568222, -29.48742, 5, 22.278416)

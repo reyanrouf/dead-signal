@@ -1,0 +1,780 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://cihdcrjk4isn0"
+path="res://.godot/imported/old_creepy_doll_house.glb-3112c26b1d0f8b2da7d1308befa97ef6.scn"
+
+[deps]
+
+source_file="res://assets/old_creepy_doll_house.glb"
+dest_files=["res://.godot/imported/old_creepy_doll_house.glb-3112c26b1d0f8b2da7d1308befa97ef6.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+mesh_library/create_categories_from_hierarchy=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"nodes": {
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box001/Box001_Material #14_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box002/Box002_Material #8_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box003/Box003_Material #12_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box004/Box004_Material #13_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box006/Box006_Material #9_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box008/Box008_Material #7_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box011/Box011_Material #5_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box012/Box012_Material #5_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box013/Box013_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box014/Box014_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box015/Box015_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box016/Box016_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box017/Box017_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box018/Box018_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box019/Box019_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box020/Box020_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box021/Box021_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box022/Box022_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box023/Box023_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box024/Box024_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box025/Box025_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box026/Box026_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box027/Box027_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box028/Box028_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box029/Box029_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box030/Box030_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box031/Box031_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box032/Box032_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box033/Box033_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box034/Box034_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box035/Box035_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box036/Box036_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box037/Box037_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box038/Box038_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box039/Box039_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box040/Box040_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box041/Box041_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box042/Box042_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box043/Box043_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box044/Box044_Material #2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box045/Box045_Material #11_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box046/Box046_Material #45_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box047/Box047_Material #44_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box048/Box048_Material #45_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box049/Box049_Material #45_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box050/Box050_Material #45_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box051/Box051_Material #45_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box052/Box052_Material #45_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box053/Box053_Material #46_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box054/Box054_Material #45_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box055/Box055_Material #45_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box056/Box056_Material #45_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box057/Box057_Material #45_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box058/Box058_Material #21_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box059/Box059_Material #21_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box060/Box060_Material #10_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box061/Box061_Material #54_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box062/Box062_Material #55_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box063/Box063_Material #55_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box064/Box064_Material #36_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box065/Box065_Material #36_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box066/Box066_Material #36_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box067/Box067_Material #36_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box068/Box068_Material #57_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box069/Box069_Material #28_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box071/Box071_Material #27_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box072/Box072_Material #21_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box073/Box073_Material #21_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box074/Box074_Material #27_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box075/Box075_Material #27_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box076/Box076_Material #26_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box077/Box077_Material #26_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box078/Box078_Material #56_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box079/Box079_Material #26_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box080/Box080_Material #59_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box081/Box081_Material #58_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box082/Box082_Material #43_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box083/Box083_Material #42_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box084/Box084_Material #40_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box085/Box085_Material #15_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box086/Box086_Material #18_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box087/Box087_Material #15_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box088/Box088_Material #15_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box089/Box089_Material #19_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box090/Box090_Material #18_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box091/Box091_Material #18_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box093/Box093_Material #18_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box094/Box094_Material #15_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box095/Box095_Material #15_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box096/Box096_Material #15_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box097/Box097_Material #16_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box098/Box098_Material #16_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box099/Box099_Material #16_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box100/Box100_Material #16_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box101/Box101_Material #17_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box102/Box102_Material #19_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box103/Box103_Material #60_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box104/Box104_Material #38_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box105/Box105_Material #39_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box106/Box106_Material #20_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box107/Box107_Material #20_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box108/Box108_Material #20_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box109/Box109_Material #20_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Box110/Box110_Material #3_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cone009/Cone009_Material #29_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cone010/Cone010_Material #31_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder001/Cylinder001_Material #53_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder002/Cylinder002_Material #53_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder003/Cylinder003_Material #49_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder004/Cylinder004_Material #49_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder005/Cylinder005_Material #52_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder006/Cylinder006_Material #51_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder007/Cylinder007_Material #50_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder008/Cylinder008_Material #48_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder009/Cylinder009_Material #48_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder010/Cylinder010_Material #48_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder011/Cylinder011_Material #48_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder012/Cylinder012_Material #48_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder013/Cylinder013_Material #48_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder014/Cylinder014_Material #48_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder015/Cylinder015_Material #48_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder016/Cylinder016_Material #48_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder017/Cylinder017_Material #48_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder018/Cylinder018_Material #47_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder019/Cylinder019_Material #47_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder020/Cylinder020_Material #47_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder021/Cylinder021_Material #23_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder022/Cylinder022_Material #23_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder023/Cylinder023_Material #22_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder024/Cylinder024_Material #22_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder025/Cylinder025_Material #22_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder026/Cylinder026_Material #22_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder027/Cylinder027_Material #23_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder028/Cylinder028_Material #23_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder029/Cylinder029_Material #22_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder030/Cylinder030_Material #35_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder031/Cylinder031_Material #30_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder032/Cylinder032_Material #23_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder033/Cylinder033_Material #23_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder034/Cylinder034_Material #22_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder035/Cylinder035_Material #22_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder036/Cylinder036_Material #22_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder037/Cylinder037_Material #22_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder038/Cylinder038_Material #24_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder039/Cylinder039_Material #24_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder040/Cylinder040_Material #24_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder041/Cylinder041_Material #25_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder042/Cylinder042_Material #25_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder043/Cylinder043_Material #25_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder044/Cylinder044_Material #22_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder045/Cylinder045_Material #22_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder046/Cylinder046_Material #62_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder047/Cylinder047_Material #63_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder048/Cylinder048_Material #65_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder049/Cylinder049_Material #62_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder050/Cylinder050_Material #65_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder051/Cylinder051_Material #66_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder052/Cylinder052_Material #32_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder053/Cylinder053_Material #32_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder054/Cylinder054_Material #32_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder055/Cylinder055_Material #32_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder056/Cylinder056_Material #33_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder057/Cylinder057_Material #33_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder058/Cylinder058_Material #34_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder059/Cylinder059_Material #34_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder060/Cylinder060_Material #61_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder061/Cylinder061_Material #37_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder062/Cylinder062_Material #23_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Cylinder063/Cylinder063_Material #23_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Object001/Object001_Material #5_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Object002/Object002_Material #4_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Object003/Object003_Material #4_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Object004/Object004_Material #5_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Object005/Object005_Material #4_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Object006/Object006_Material #5_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/Plane001/Plane001_Material #41_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/roof/roof_Material #4_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/roof001/roof001_Material #4_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/window/window_Material #6_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/window001/window001_Material #6_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/window002/window002_Material #6_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/window003/window003_Material #6_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/DollHouse_Max_01_FBX/RootNode/window004/window004_Material #6_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=1

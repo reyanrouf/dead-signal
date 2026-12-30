@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://dvfjkwddvsq7s"]
 
 [ext_resource type="PackedScene" uid="uid://biacqsmglxwx4" path="res://scenes/player.tscn" id="1_nnsk1"]
-[ext_resource type="PackedScene" uid="uid://cihdcrjk4isn0" path="res://assets/old_creepy_doll_house.glb" id="2_rwgxs"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fj7yv"]
 albedo_color = Color(0.16862746, 0.16862746, 0.16862746, 1)
@@ -28,7 +27,7 @@ volumetric_fog_density = 0.025
 [node name="world" type="Node3D" unique_id=621214252]
 
 [node name="Player" parent="." unique_id=1633443558 instance=ExtResource("1_nnsk1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 3)
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=592483015]
 use_collision = true
@@ -44,5 +43,75 @@ light_color = Color(0.654902, 0.78039217, 0.90588236, 1)
 light_energy = 0.15
 shadow_enabled = true
 
-[node name="Sketchfab_Scene" parent="." unique_id=1912314102 instance=ExtResource("2_rwgxs")]
-transform = Transform3D(0.34739703, 0, 0, 0, 0.26040456, 0, 0, 0, 0.568222, -29.48742, 5, 22.278416)
+[node name="Mansion" type="CSGCombiner3D" parent="." unique_id=1751026159]
+use_collision = true
+
+[node name="FoyerFloor" type="CSGBox3D" parent="Mansion" unique_id=1817088944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
+size = Vector3(10, 0.5, 12)
+
+[node name="BedroomFloor" type="CSGBox3D" parent="Mansion" unique_id=1313866452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 0.25, 0)
+size = Vector3(7, 0.5, 7)
+
+[node name="BedroomCeiling" type="CSGBox3D" parent="Mansion" unique_id=1258704500]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 4.75, 0)
+size = Vector3(7, 0.5, 7)
+
+[node name="BedroomEastWall" type="CSGBox3D" parent="Mansion" unique_id=1934383413]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.75, 2.5, 0)
+size = Vector3(0.5, 4, 7)
+
+[node name="BedroomNorthWall" type="CSGBox3D" parent="Mansion" unique_id=1486651930]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 2.5, -3.25)
+size = Vector3(7, 4, 0.5)
+
+[node name="BedroomSouthWall" type="CSGBox3D" parent="Mansion" unique_id=1726647098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 2.5, 3.25)
+size = Vector3(7, 4, 0.5)
+
+[node name="BackWall" type="CSGBox3D" parent="Mansion" unique_id=730035934]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, -5.75)
+size = Vector3(10, 4, 0.5)
+
+[node name="FrontWall" type="CSGBox3D" parent="Mansion" unique_id=505688970]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, 5.75)
+size = Vector3(10, 4, 0.5)
+
+[node name="LeftWall" type="CSGBox3D" parent="Mansion" unique_id=1398914745]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.75, 2.5, 0)
+size = Vector3(0.5, 4, 12)
+
+[node name="RightWall" type="CSGBox3D" parent="Mansion" unique_id=431025877]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.75, 2.5, 0)
+size = Vector3(0.5, 4, 12)
+
+[node name="FoyerCeiling" type="CSGBox3D" parent="Mansion" unique_id=1093292918]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.75, 0)
+size = Vector3(10, 0.5, 12)
+
+[node name="Pillar1" type="CSGBox3D" parent="Mansion" unique_id=1062990579]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 2.5, -2.5)
+size = Vector3(0.5, 4, 0.5)
+
+[node name="Pillar2" type="CSGBox3D" parent="Mansion" unique_id=1336377918]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 2.5, -2.5)
+size = Vector3(0.5, 4, 0.5)
+
+[node name="Pillar3" type="CSGBox3D" parent="Mansion" unique_id=1401368168]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 2.5, 2.5)
+size = Vector3(0.5, 4, 0.5)
+
+[node name="Pillar4" type="CSGBox3D" parent="Mansion" unique_id=1667957802]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 2.5, 2.5)
+size = Vector3(0.5, 4, 0.5)
+
+[node name="DoorCut_Right" type="CSGBox3D" parent="Mansion" unique_id=935934381]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.75, 1.9, 0)
+operation = 2
+size = Vector3(1.5, 2.8, 1.6)
+
+[node name="DoorCut_Front" type="CSGBox3D" parent="Mansion" unique_id=1515999734]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 5.75)
+operation = 2
+size = Vector3(1.8, 2.8, 1.5)

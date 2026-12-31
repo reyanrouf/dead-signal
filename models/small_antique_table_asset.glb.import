@@ -1,0 +1,145 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://c2eclvx0klx8"
+path="res://.godot/imported/small_antique_table_asset.glb-efadefd48bfd3a5a11d25c446545f77f.scn"
+
+[deps]
+
+source_file="res://models/small_antique_table_asset.glb"
+dest_files=["res://.godot/imported/small_antique_table_asset.glb-efadefd48bfd3a5a11d25c446545f77f.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+mesh_library/create_categories_from_hierarchy=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"nodes": {
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/Candelabra/Candelabra_Candelabra_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/Clock Arrow L/Object_58/Clock Arrow L_Clockk_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/Clock Arrow S/Object_61/Clock Arrow S_Clockk_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/Clock/Object_5/Clock_Clockk_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/Plane001/Plane001_Material #3_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/Plane002/Plane002_Material #3_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/Plane003/Plane003_Material #3_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/Plane004/Plane004_Material #3_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/Plane005/Plane005_Material #3_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/Plane006/Plane006_Material #3_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/Plane007/Plane007_Floor_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/Sit/Object_32/Sit_Stooll_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/Stool/Object_35/Stool_Stooll_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/Table Pac/Table Pac_Tablea_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/Table/Object_10/Table_Tablea_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/book1_low001/Object_24/book1_low001_BooksWhNames_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/book2_low001/Object_21/book2_low001_BooksWhNames_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/book3_low001/Object_27/book3_low001_BooksWhNames_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/book4_low001/Object_15/book4_low001_BooksWhNames_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/book5_low001/Object_18/book5_low001_BooksWhNames_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/coin1_low/coin1_low_coinss_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/coin2_low/coin2_low_coinss_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/coin2_low001/coin2_low001_coinss_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/811554c1e84f45d887dd20c1c1761c3c_fbx/Object_2/RootNode/page_low/page_low_Pagee_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=1

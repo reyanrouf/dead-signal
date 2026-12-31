@@ -3,6 +3,11 @@
 [ext_resource type="PackedScene" uid="uid://biacqsmglxwx4" path="res://scenes/player.tscn" id="1_nnsk1"]
 [ext_resource type="PackedScene" uid="uid://cmr0k5pif34tl" path="res://scenes/door.tscn" id="1_rwgxs"]
 [ext_resource type="Material" uid="uid://ggip15eh47ay" path="res://models/wood_floor.tres" id="3_4wyf3"]
+[ext_resource type="Material" uid="uid://bob25loaw606e" path="res://models/mansion_wall.tres" id="4_k0juu"]
+[ext_resource type="Script" uid="uid://dbvrxxkxsu71p" path="res://scripts/foyer_light.gd" id="5_4mrxx"]
+[ext_resource type="PackedScene" uid="uid://2mwpw08ti2e6" path="res://models/horror_bed.glb" id="5_i7141"]
+[ext_resource type="PackedScene" uid="uid://c2eclvx0klx8" path="res://models/small_antique_table_asset.glb" id="6_4mrxx"]
+[ext_resource type="PackedScene" uid="uid://lx50t8eu22v7" path="res://models/victorian_rug.glb" id="7_7r4gi"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fj7yv"]
 albedo_color = Color(0.16862746, 0.16862746, 0.16862746, 1)
@@ -23,6 +28,10 @@ sky = SubResource("Sky_036b0")
 tonemap_mode = 4
 ssao_enabled = true
 glow_enabled = true
+fog_enabled = true
+fog_light_color = Color(0.043137256, 0.050980393, 0.07058824, 1)
+fog_light_energy = 0.3
+fog_density = 0.8
 volumetric_fog_enabled = true
 volumetric_fog_density = 0.025
 
@@ -30,6 +39,9 @@ volumetric_fog_density = 0.025
 
 [node name="Door" parent="." unique_id=1315530931 instance=ExtResource("1_rwgxs")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.75, 0.51, 0.79)
+
+[node name="LaundryDoor" parent="." unique_id=434006489 instance=ExtResource("1_rwgxs")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.75, 0.51, 0.79)
 
 [node name="Player" parent="." unique_id=1633443558 instance=ExtResource("1_nnsk1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 3)
@@ -61,25 +73,55 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 0.25, 0)
 size = Vector3(7, 0.5, 7)
 material = ExtResource("3_4wyf3")
 
+[node name="LaundryFloor" type="CSGBox3D" parent="Mansion" unique_id=477505191]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, 0.25, 0)
+size = Vector3(7, 0.5, 7)
+material = ExtResource("3_4wyf3")
+
 [node name="BedroomCeiling" type="CSGBox3D" parent="Mansion" unique_id=1258704500]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 4.75, 0)
 size = Vector3(7, 0.5, 7)
+material = ExtResource("4_k0juu")
+
+[node name="LaundryCeiling" type="CSGBox3D" parent="Mansion" unique_id=159092335]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, 4.75, 0)
+size = Vector3(7, 0.5, 7)
+material = ExtResource("4_k0juu")
 
 [node name="BedroomEastWall" type="CSGBox3D" parent="Mansion" unique_id=1934383413]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.75, 2.5, 0)
 size = Vector3(0.5, 4, 7)
+material = ExtResource("4_k0juu")
+
+[node name="LaundryWestWall" type="CSGBox3D" parent="Mansion" unique_id=392345135]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.75, 2.5, 0)
+size = Vector3(0.5, 4, 7)
+material = ExtResource("4_k0juu")
 
 [node name="BedroomNorthWall" type="CSGBox3D" parent="Mansion" unique_id=1486651930]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 2.5, -3.25)
 size = Vector3(7, 4, 0.5)
+material = ExtResource("4_k0juu")
+
+[node name="LaundryNorthWall" type="CSGBox3D" parent="Mansion" unique_id=207213189]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, 2.5, -3.25)
+size = Vector3(7, 4, 0.5)
+material = ExtResource("4_k0juu")
 
 [node name="BedroomSouthWall" type="CSGBox3D" parent="Mansion" unique_id=1726647098]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 2.5, 3.25)
 size = Vector3(7, 4, 0.5)
+material = ExtResource("4_k0juu")
+
+[node name="BedroomSouthWall2" type="CSGBox3D" parent="Mansion" unique_id=1122317813]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, 2.5, 3.25)
+size = Vector3(7, 4, 0.5)
+material = ExtResource("4_k0juu")
 
 [node name="BackWall" type="CSGBox3D" parent="Mansion" unique_id=730035934]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, -5.75)
 size = Vector3(10, 4, 0.5)
+material = ExtResource("4_k0juu")
 
 [node name="FrontWall" type="CSGBox3D" parent="Mansion" unique_id=505688970]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, 5.75)
@@ -88,39 +130,87 @@ size = Vector3(10, 4, 0.5)
 [node name="LeftWall" type="CSGBox3D" parent="Mansion" unique_id=1398914745]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.75, 2.5, 0)
 size = Vector3(0.5, 4, 12)
+material = ExtResource("4_k0juu")
 
 [node name="RightWall" type="CSGBox3D" parent="Mansion" unique_id=431025877]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.75, 2.5, 0)
 size = Vector3(0.5, 4, 12)
+material = ExtResource("4_k0juu")
 
 [node name="FoyerCeiling" type="CSGBox3D" parent="Mansion" unique_id=1093292918]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.75, 0)
 size = Vector3(10, 0.5, 12)
+material = ExtResource("4_k0juu")
 
 [node name="Pillar1" type="CSGBox3D" parent="Mansion" unique_id=1062990579]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 2.5, -2.5)
 size = Vector3(0.5, 4, 0.5)
+material = ExtResource("4_k0juu")
 
 [node name="Pillar2" type="CSGBox3D" parent="Mansion" unique_id=1336377918]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 2.5, -2.5)
 size = Vector3(0.5, 4, 0.5)
+material = ExtResource("4_k0juu")
 
 [node name="Pillar3" type="CSGBox3D" parent="Mansion" unique_id=1401368168]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 2.5, 2.5)
 size = Vector3(0.5, 4, 0.5)
+material = ExtResource("4_k0juu")
 
 [node name="Pillar4" type="CSGBox3D" parent="Mansion" unique_id=1667957802]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 2.5, 2.5)
 size = Vector3(0.5, 4, 0.5)
+material = ExtResource("4_k0juu")
 
 [node name="DoorCut_Right" type="CSGBox3D" parent="Mansion" unique_id=935934381]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.75, 1.9, 0)
 operation = 2
 size = Vector3(1.5, 2.8, 1.6)
+material = ExtResource("4_k0juu")
+
+[node name="DoorCut_Left" type="CSGBox3D" parent="Mansion" unique_id=1754843360]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.75, 1.9, 0)
+operation = 2
+size = Vector3(1.5, 2.8, 1.6)
+material = ExtResource("4_k0juu")
 
 [node name="DoorCut_Front" type="CSGBox3D" parent="Mansion" unique_id=1515999734]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 5.75)
 operation = 2
 size = Vector3(1.8, 2.8, 1.5)
+material = ExtResource("4_k0juu")
 
 [node name="Floors" type="Node3D" parent="." unique_id=356510165]
+
+[node name="Lights" type="Node3D" parent="." unique_id=2078861723]
+
+[node name="FoyerLight" type="OmniLight3D" parent="Lights" unique_id=984082532]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.8, 0)
+light_color = Color(1, 0.7411765, 0.4509804, 1)
+light_energy = 0.8
+shadow_enabled = true
+omni_range = 12.0
+script = ExtResource("5_4mrxx")
+
+[node name="BedroomLight" type="OmniLight3D" parent="Lights" unique_id=2105082453]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 3.8, 0)
+light_color = Color(1, 0.7411765, 0.4509804, 1)
+light_energy = 0.5
+omni_range = 12.0
+
+[node name="LaundryLight" type="OmniLight3D" parent="Lights" unique_id=220923265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, 3.8, 0)
+light_color = Color(1, 0.7411765, 0.4509804, 1)
+light_energy = 0.5
+omni_range = 12.0
+
+[node name="Furniture" type="Node3D" parent="." unique_id=719852597]
+
+[node name="HorrorBed" parent="Furniture" unique_id=1077152206 instance=ExtResource("5_i7141")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 10, 0.5, 0)
+
+[node name="AntiqueTable" parent="Furniture" unique_id=734343739 instance=ExtResource("6_4mrxx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -4.2)
+
+[node name="Sketchfab_Scene" parent="Furniture" unique_id=997762488 instance=ExtResource("7_7r4gi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.51, 0)

@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bob25loaw606e"]
+
+[ext_resource type="Texture2D" uid="uid://flp8rne14u6a" path="res://models/PaintedPlaster016_1K-JPG_Color.jpg" id="1_po7oj"]
+[ext_resource type="Texture2D" uid="uid://bxi57d5ggcpk8" path="res://models/PaintedPlaster016_1K-JPG_NormalGL.jpg" id="2_ff1ll"]
+[ext_resource type="Texture2D" uid="uid://2jpx37grkobi" path="res://models/PaintedPlaster016_1K-JPG_Roughness.jpg" id="3_tv1j0"]
+
+[resource]
+albedo_texture = ExtResource("1_po7oj")
+roughness_texture = ExtResource("3_tv1j0")
+normal_enabled = true
+normal_texture = ExtResource("2_ff1ll")
+uv1_triplanar = true

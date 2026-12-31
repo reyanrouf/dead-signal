@@ -12,6 +12,8 @@ var _bob_time: float = 0.0
 var _base_cam_y: float = 0.0
 var _ignore_mouse_frames: int = 0
 var inventory: Array[String] = []
+var _message_text: String = ""
+var _message_timer: float = 0.0
 
 @onready var camera_pivot: Node3D = $CameraPivot
 @onready var camera: Camera3D = $CameraPivot/Camera3D
@@ -27,10 +29,7 @@ func _ready() -> void:
 	prompt_label.text = "Click game window to lock mouse"
 
 func _input(event: InputEvent) -> void:
-	if event.is_action_pressed("ui_cancel") or (
-		event is InputEventKey and event.pressed and not event.echo
-		and (event.keycode == KEY_ESCAPE or event.physical_keycode == KEY_ESCAPE)
-	):
+	if event.is_action_pressed("ui_cancel") or (event is InputEventKey and event.pressed and not event.echo and (event.keycode == KEY_ESCAPE or event.physical_keycode == KEY_ESCAPE)):
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 		get_viewport().set_input_as_handled()
 		return
@@ -74,6 +73,8 @@ func _physics_process(delta: float) -> void:
 
 	move_and_slide()
 	_update_headbob(delta, direction != Vector3.ZERO)
+	if _message_timer > 0.0:
+		_message_timer -= delta
 	_update_interaction()
 
 func _update_headbob(delta: float, is_moving: bool) -> void:
@@ -84,19 +85,36 @@ func _update_headbob(delta: float, is_moving: bool) -> void:
 	else:
 		camera.position.y = lerpf(camera.position.y, _base_cam_y, delta * 8.0)
 
+func add_item(item_name: String) -> void:
+	if item_name not in inventory:
+		inventory.append(item_name)
+	show_message("Picked up: " + item_name)
+
+func has_item(item_name: String) -> bool:
+	return item_name in inventory
+
+func show_message(text: String, duration: float = 2.5) -> void:
+	_message_text = text
+	_message_timer = duration
+
 func _update_interaction() -> void:
 	if Input.mouse_mode != Input.MOUSE_MODE_CAPTURED:
 		return
-	prompt_label.text = ""
+
 	if not interact_ray.is_colliding():
+		prompt_label.text = _message_text if _message_timer > 0.0 else ""
 		return
 
 	var target := interact_ray.get_collider()
 	if target and target.has_method("interact"):
-		if target.has_method("get_prompt"):
+		if _message_timer > 0.0:
+			prompt_label.text = _message_text
+		elif target.has_method("get_prompt"):
 			prompt_label.text = target.get_prompt()
 		else:
 			prompt_label.text = "Press E to Interact"
 
 		if Input.is_action_just_pressed("interact"):
 			target.interact()
+	else:
+		prompt_label.text = _message_text if _message_timer > 0.0 else ""

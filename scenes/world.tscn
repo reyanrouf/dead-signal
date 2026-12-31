@@ -191,6 +191,8 @@ light_energy = 0.8
 shadow_enabled = true
 omni_range = 12.0
 script = ExtResource("5_4mrxx")
+min_energy_multiplier = null
+max_energy_multiplier = null
 
 [node name="BedroomLight" type="OmniLight3D" parent="Lights" unique_id=2105082453]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 3.8, 0)

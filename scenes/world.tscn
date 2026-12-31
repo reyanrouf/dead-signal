@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://dvfjkwddvsq7s"]
 
 [ext_resource type="PackedScene" uid="uid://biacqsmglxwx4" path="res://scenes/player.tscn" id="1_nnsk1"]
+[ext_resource type="PackedScene" uid="uid://cmr0k5pif34tl" path="res://scenes/door.tscn" id="1_rwgxs"]
+[ext_resource type="Material" uid="uid://ggip15eh47ay" path="res://models/wood_floor.tres" id="3_4wyf3"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fj7yv"]
 albedo_color = Color(0.16862746, 0.16862746, 0.16862746, 1)
@@ -26,6 +28,9 @@ volumetric_fog_density = 0.025
 
 [node name="world" type="Node3D" unique_id=621214252]
 
+[node name="Door" parent="." unique_id=1315530931 instance=ExtResource("1_rwgxs")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.75, 0.51, 0.79)
+
 [node name="Player" parent="." unique_id=1633443558 instance=ExtResource("1_nnsk1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 3)
 
@@ -49,10 +54,12 @@ use_collision = true
 [node name="FoyerFloor" type="CSGBox3D" parent="Mansion" unique_id=1817088944]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
 size = Vector3(10, 0.5, 12)
+material = ExtResource("3_4wyf3")
 
 [node name="BedroomFloor" type="CSGBox3D" parent="Mansion" unique_id=1313866452]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 0.25, 0)
 size = Vector3(7, 0.5, 7)
+material = ExtResource("3_4wyf3")
 
 [node name="BedroomCeiling" type="CSGBox3D" parent="Mansion" unique_id=1258704500]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 4.75, 0)
@@ -115,3 +122,5 @@ size = Vector3(1.5, 2.8, 1.6)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 5.75)
 operation = 2
 size = Vector3(1.8, 2.8, 1.5)
+
+[node name="Floors" type="Node3D" parent="." unique_id=356510165]

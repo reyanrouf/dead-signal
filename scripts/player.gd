@@ -92,7 +92,11 @@ func _update_interaction() -> void:
 		return
 
 	var target := interact_ray.get_collider()
-	if target and target.has_method("get_prompt"):
-		prompt_label.text = target.get_prompt(self)
-	if target and target.has_method("interact") and Input.is_action_just_pressed("interact"):
-		target.interact(self)
+	if target and target.has_method("interact"):
+		if target.has_method("get_prompt"):
+			prompt_label.text = target.get_prompt()
+		else:
+			prompt_label.text = "Press E to Interact"
+
+		if Input.is_action_just_pressed("interact"):
+			target.interact()

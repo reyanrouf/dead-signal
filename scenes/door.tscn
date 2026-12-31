@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cmr0k5pif34tl"]
 
-[ext_resource type="Script" uid="uid://mbkmr1ncecnh" path="res://scripts/handle.gd" id="1_hpvv5"]
+[ext_resource type="Script" uid="uid://bqah4va8ik3pw" path="res://scripts/door.gd" id="1_hpvv5"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_le5y5"]
 size = Vector3(1.58, 2.78, 0.12)
@@ -15,6 +15,7 @@ size = Vector3(1.58, 2.78, 0.12)
 size = Vector3(0.14, 0.06, 0.24)
 
 [node name="Door" type="StaticBody3D" unique_id=1315530931]
+script = ExtResource("1_hpvv5")
 
 [node name="DoorMesh" type="MeshInstance3D" parent="." unique_id=784916025]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.79, 1.39, 0)
@@ -28,4 +29,3 @@ shape = SubResource("BoxShape3D_5f452")
 [node name="Handle" type="MeshInstance3D" parent="." unique_id=254631533]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4, 1.05, 0)
 mesh = SubResource("BoxMesh_u3ja6")
-script = ExtResource("1_hpvv5")
